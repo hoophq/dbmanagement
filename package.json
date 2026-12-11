@@ -28,5 +28,8 @@
   "homepage": "https://github.com/hoophq/dbmanagement#readme",
   "devDependencies": {
     "@types/mysql": "^2.15.26"
+  },
+  "overrides": {
+    "fast-xml-parser": "^5.12.1"
   }
 }
