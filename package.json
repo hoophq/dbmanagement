@@ -18,7 +18,7 @@
     "mysql2": "^3.11.3",
     "node-vault": "^0.10.2",
     "pg": "^8.13.0",
-    "urllib": "^4.4.0"
+    "urllib": "^4.9.2"
   },
   "author": "sandro@hoop.dev",
   "license": "MIT",
