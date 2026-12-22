@@ -29,6 +29,9 @@
   "devDependencies": {
     "@types/mysql": "^2.15.26"
   },
+  "engines": {
+    "node": ">=20.18.1"
+  },
   "overrides": {
     "fast-xml-parser": "^5.12.1"
   }

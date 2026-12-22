@@ -194,7 +194,7 @@ CSV_FILE=./data/config.csv node main.js
 
 ## Running as a Hoop Runbook
 
-This script requires nodejs version 20+ and the following dependencies installed locally:
+This script requires nodejs version 20.18.1+ and the following dependencies installed locally:
 
 - csv-parse: `5.5.6`
 - node-vault: `0.10.2`
