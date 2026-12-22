@@ -199,10 +199,10 @@ This script requires nodejs version 20+ and the following dependencies installed
 - csv-parse: `5.5.6`
 - node-vault: `0.10.2`
 - pg: `8.13.0`
-- mysql2: `3.11.3`
+- mysql2: `3.23.1`
 - mssql: `11.0.1`
-- urllib: `4.4.0`
-- @aws-sdk/client-sfn: `3.687.0`
+- urllib: `4.9.2`
+- @aws-sdk/client-sfn: `3.1195.0`
 
 1. Create a Dockerfile and install the dependencies via `npm`
 
@@ -213,10 +213,10 @@ RUN npm install --global \
     csv-parse@5.5.6 \
     node-vault@0.10.2 \
     pg@8.13.0 \
-    mysql2@3.11.3 \
+    mysql2@3.23.1 \
     mssql@11.0.1 \
-    urllib@4.4.0 \
-    @aws-sdk/client-sfn@3.687.0
+    urllib@4.9.2 \
+    @aws-sdk/client-sfn@3.1195.0
 ```
 
 2. Build and push your image to your registry
