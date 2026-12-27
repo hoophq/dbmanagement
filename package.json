@@ -33,6 +33,9 @@
     "node": ">=20.18.1"
   },
   "overrides": {
-    "fast-xml-parser": "^5.12.1"
+    "fast-xml-parser": "^5.12.1",
+    "postman-request": {
+      "qs": "^6.16.0"
+    }
   }
 }
